@@ -1,0 +1,28 @@
+{
+  "name": "thespringway",
+  "version": "1.0.0",
+  "description": "Package that add the @Service and @Repository in typescript like a Spring Framework",
+  "main": "dist/container.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "spring",
+    "ts",
+    "repository",
+    "service"
+  ],
+  "author": "Mauricio Aponte Steiner",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "reflect-metadata": "^0.2.2"
+  }
+}
