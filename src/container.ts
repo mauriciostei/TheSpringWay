@@ -4,13 +4,13 @@ type Constructor<T = any> = new (...args: any[]) => T
 type AbstractConstructor<T = any> = abstract new (...args: any[]) => T
 type Token<T = any> = Constructor<T> | AbstractConstructor<T>
 
-const respositories = new Map<Token, Constructor>()
+const repositories = new Map<Token, Constructor>()
 const services = new Map<Token, Constructor>()
 const singletons = new Map<Token, any>()
 
 export function Repository<T>(token?: Token<T>) {
     return function (target: Constructor<T>) {
-        respositories.set(token ?? target, target)
+        repositories.set(token ?? target, target)
     }
 }
 
@@ -21,9 +21,9 @@ export function Service<T>(token?: Token<T>) {
 }
 
 function getProvider<T>(token: Token<T>): Constructor<T> {
-    const provider = services.get(token) ?? respositories.get(token)
+    const provider = services.get(token) ?? repositories.get(token)
 
-    if (!provider) throw new Error(`No provider register for '${token.name}'`)
+    if (!provider) throw new Error(`No provider registered for '${token.name}'`)
 
     return provider
 }
