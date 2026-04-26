@@ -1,6 +1,6 @@
 {
   "name": "thespringway",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Package that add the @Service and @Repository in typescript like a Spring Framework",
   "main": "dist/container.js",
   "types": "dist/container.d.ts",

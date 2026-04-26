@@ -8,6 +8,19 @@ This project is a lightweight annotation-based utility that brings Spring Boot-s
 ## Usage
 This package provides two decorators, `@Repository` and `@Service`, which can be integrated as shown below (example only).
 
+### Setup
+First you need to add the following configuration to your `tsconfig.json` file:
+
+```json
+{
+    "compilerOptions": {
+        "experimentalDecorators": true,
+		"emitDecoratorMetadata": true,
+    	"target": "ES2020",
+    }
+}
+```
+
 ### Services
 In this case, simply adding the `@Service()` annotation is enough.
 
