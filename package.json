@@ -1,6 +1,6 @@
 {
   "name": "thespringway",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Package that add the @Service and @Repository in typescript like a Spring Framework",
   "main": "dist/container.js",
   "types": "dist/container.d.ts",
@@ -26,6 +26,14 @@
     "service"
   ],
   "author": "Mauricio Aponte Steiner",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mauriciostei/TheSpringWay.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mauriciostei/TheSpringWay/issues"
+  },
+  "homepage": "https://github.com/mauriciostei/TheSpringWay#readme",
   "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
